@@ -1,33 +1,57 @@
 {
     "experiences": [
         {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
+            "title": "Frontend Developer",
+            "subtitle": "Digital Resource",
             "workType": "Full-time",
             "workDescription": [
-                "Integrated **2** new product.",
-                "Worked on adding **def** to **bcd**. Improved speed by 50%."
+                "Developed and optimized React/Next.js-based web applications, improving page loading performance by 40% through component optimization, code splitting, and frontend asset management",
+                "Built reusable UI components and standardized frontend architecture, reducing new page development time by 30% and improving design consistency across multiple platforms.",
+                "Implemented responsive web designs supporting desktop, tablet, and mobile devices, increasing mobile usability and improving client satisfaction with the overall user experience.",
+                "Improved frontend performance by optimizing API data fetching, image loading, and rendering processes, reducing average page response time by 35%.",
+                "Collaborated with designers and backend engineers to resolve UI/UX issues, successfully delivering customer-facing applications with fewer post-release defects.",
+                "Received positive client feedback for delivering high-quality interfaces, improving usability, and providing proactive solutions beyond assigned frontend tasks"
             ],
-            "dateText": "06/20XX – Present"
+            "dateText": "08/2019 –08/2021"
         },
         {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
-            "workType": "Internship",
+            "title": "Full Stack Developer",
+            "subtitle": "Oyova",
+            "workType": "Full-time",
             "workDescription": [
-                "Worked on abc."
+                "Designed and developed full-stack enterprise applications using React, Node.js, ASP.NET  Core, and SQL databases, supporting 500+ daily business users and improving operational efficiency.",
+                "Built scalable REST API services and optimized database queries, reducing system response time by 30% and improving overall application performance.",
+                "Developed business management features including user authentication, workflow automation, reporting dashboards, and data management modules, reducing manual business operations by 50%.",
+                "Integrated third-party services such as payment gateways, external APIs, and cloud services, improving system connectivity and eliminating repetitive manual processes.",
+                "Implemented database optimization strategies including indexing, query improvements, and data structure redesign, improving report generation speed by 40%.",
+                "Received client recognition for delivering stable systems, quickly resolving production issues, and providing technical solutions that improved long-term maintainability."
             ],
-            "dateText": "01/20XX – 05/20XX"
+            "dateText": "09/2021 – 08/2024"
         },
         {
-            "title": "App Developer",
-            "subtitle": "ABC Pvt Ltd",
-            "workType": "Freelance",
+            "title": " Full Stack AI Developer",
+            "subtitle": "Revelry Labs",
+            "workType": "Full-time",
             "workDescription": [
-                "Developed the official apps for the startup for both Android and iOS using hybrid framework.",
-                "Done bcd work."
+                "Designed and developed AI-powered SaaS applications integrating OpenAI API, Claude API, and custom AI workflows, enabling automation for 1000+ business users.",
+                "Developed an AI document processing workflow using OpenAI API and RAG architecture. Designed the backend pipeline for document extraction and validation, reducing manual review time by approximately 65% for business operations teams.",
+                "Developed backend services using Python, FastAPI, Node.js, and cloud infrastructure, supporting 1M+ API requests per month with high system availability.",
+                "Improved AI output quality by 25% through prompt engineering, RAG architecture implementation, vector database integration, and continuous AI response evaluation.",
+                "Integrated 10+ internal and third-party systems, including business platforms, APIs, and data services, improving workflow efficiency and reducing manual operations.",
+                "Led technical discussions, performed code reviews, optimized system architecture, and received positive client feedback for successfully transforming business processes through AI technology"
             ],
-            "dateText": "09/20XX – 01/20YY"
+            "dateText": "08/2024 – 04/2026"
+        },
+        {
+            "title": " Full Stack AI Developer",
+            "subtitle": "Freelancer",
+            "workType": "Part-time",
+            "workDescription": [
+                " Developed SaaS applications and AI automation solutions for international clients using React, Next.js, Python, and LLM APIs.",
+                "Built custom AI workflows integrating OpenAI API and RAG pipelines, reducing manual business operations by 50%.",
+                "Managed end-to-end development including requirement analysis, architecture design, implementation, and deployment."
+            ],
+            "dateText": "07/2026 – Present"
         }
     ]
 }
