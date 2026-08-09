@@ -19,7 +19,8 @@ function MainApp() {
 
   return (
     <div className="MainApp">
-      <NavBar />
+      hello world!
+      {/* <NavBar />
       <main className="main">
         <Suspense fallback={<FallbackSpinner />}>
           <Routes>
@@ -37,7 +38,7 @@ function MainApp() {
               })}
           </Routes>
         </Suspense>
-      </main>
+      </main> */}
     </div>
   );
 }
