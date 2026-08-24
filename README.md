@@ -222,7 +222,7 @@ It has 2 keys, *logo* and *sections*.
 ```
 {
     "name": "Your Name",
-    "roles": ["a Developer", "a Freelancer"],
+    "roles": ["a Full-Stack AI Developer", "a Freelancer"],
     "status": "Open to building cool things"
 }
 ```
@@ -239,21 +239,17 @@ It has 2 keys, *logo* and *sections*.
 ```
 {
     "social": [
-        {
-            "network" : "linkedin",
-            "href": "https://linkedin.com/"
-        },
+    
         {
             "network" : "github",
-            "href": "https://github.com/"
+            "href": "https://github.com/suzuki-429"
         },
         {
-            "network" : "leetcode",
-            "href": "https://leetcode.com/"
+        
         },
         {
             "network" : "email",
-            "href": "mailto:test@test.com"
+            "href": "uytwqhbclpf379@gmail.com"
         }
     ]
 }
@@ -343,26 +339,6 @@ It has 2 keys, *logo* and *sections*.
 - open `public/profile/education.json`
 
 ```
-{
-    "education":[
-        {
-            "title": "Jun 20XX - Jun 20YY",
-            "cardTitle": "B.Tech, Computer Science",
-            "cardSubtitle":"XYZ University, City",
-            "cardDetailedText": "CGPA - 9.5",
-            "icon" : {
-                "src": "images/education/lorem-ipsum.png"
-            }
-        },
-        {
-            "title": "Apr 20XX",
-            "cardTitle": "High School",
-            "cardSubtitle":"ABC School, City",
-            "cardDetailedText": "Marks - 95%"
-        }
-    ]
-}
-```
 
 | key | Description |
 | ----------- | ----------- |
@@ -379,40 +355,6 @@ It has 2 keys, *logo* and *sections*.
 - open `public/profile/experiences.json`
 
 ```
-{
-    "experiences": [
-        {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
-            "workType": "Full-time",
-            "workDescription": [
-                "Integrated **2** new product.",
-                "Worked on adding **def** to **bcd**. Improved speed by 50%."
-            ],
-            "dateText": "06/20XX – Present"
-        },
-        {
-            "title": "Software Engineer",
-            "subtitle": "XYZ Ltd",
-            "workType": "Internship",
-            "workDescription": [
-                "Worked on abc."
-            ],
-            "dateText": "01/20XX – 05/20XX"
-        },
-        {
-            "title": "App Developer",
-            "subtitle": "ABC Pvt Ltd",
-            "workType": "Freelance",
-            "workDescription": [
-                "Developed the official apps for the startup for both Android and iOS using hybrid framework.",
-                "Done bcd work."
-            ],
-            "dateText": "09/20XX – 01/20YY"
-        }
-    ]
-}
-```
 
 | key | Description |
 | ----------- | ----------- |
@@ -427,67 +369,6 @@ It has 2 keys, *logo* and *sections*.
 
 - open `public/profile/projects.json`
 
-```
-{
-    "projects" : [
-        {
-            "image" : "images/projects/portfolio-poster.png",
-            "title": "Dev Portfolio",
-            "bodyText": "- Developer Portfolio Website made in React\n -  Fully customisable and dynamic, easily change data and images.\n - Dark Mode Support",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/dev-portfolio"
-                },
-                {
-                    "text": "Live",
-                    "href": "https://mayankagarwal.me"
-                }
-            ],
-            "tags" : [
-                "React",
-                "Portfolio",
-                "JavaScript"
-            ]
-        },
-        {
-            "title": "MVVM Sample App",
-            "bodyText": "- An Android App that loads data from mock API and show in both **LinearLayout** and **GridLayout RecyclerView**.\n - Offline support using **Room** DB and **NetworkBoundResource**.\n - Uses the **MVVM** architecture.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/mvvm-sample-app"
-                }
-            ],
-            "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Room",
-                "Coroutines",
-                "Flow",
-                "Hilt-Dagger",
-                "NetworkBoundResource"
-            ]
-        },
-        {
-            "title": "Task Tracker",
-            "bodyText": "- A simple Task Tracker web app made with **Angular 12**.\n - Uses **mock JSON server** to get, add, delete or update tasks.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/task-tracker-app"
-                }
-            ],
-            "tags" : [
-                "TypeScript",
-                "Angular 12",
-                "JavaScript"
-            ]
-        }
-    ]
-}
-```
 
 
 | key | Description |
