@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0f6"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#500724"/>
+    </linearGradient>
+    <filter id="blob"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="600" cy="200" rx="200" ry="150" fill="#ec4899" opacity="0.07" filter="url(#blob)"/>
+
+  <!-- ══ STORE MOCKUP (left) ══ -->
+  <rect x="30" y="28" width="430" height="394" rx="14" fill="#fff" stroke="#fce7f3" stroke-width="2"/>
+  <!-- Browser bar -->
+  <rect x="30" y="28" width="430" height="38" rx="14" fill="#fff5f8"/>
+  <rect x="30" y="50" width="430" height="16" fill="#fff5f8"/>
+  <circle cx="52" cy="47" r="5" fill="#fca5a5"/>
+  <circle cx="68" cy="47" r="5" fill="#fcd34d"/>
+  <circle cx="84" cy="47" r="5" fill="#86efac"/>
+  <rect x="148" y="39" width="194" height="16" rx="8" fill="#fce7f3"/>
+  <text x="245" y="51" font-family="monospace" font-size="9" fill="#9d174d" text-anchor="middle">rumusha.clothing ↗</text>
+
+  <!-- Nav -->
+  <rect x="46" y="78" width="398" height="30" fill="#fff"/>
+  <text x="66" y="100" font-family="sans-serif" font-size="15" fill="#1f2937" font-weight="800" letter-spacing="3">RUMUSHA</text>
+  <text x="210" y="100" font-family="sans-serif" font-size="10" fill="#6b7280">New In</text>
+  <text x="258" y="100" font-family="sans-serif" font-size="10" fill="#6b7280">Tops</text>
+  <text x="300" y="100" font-family="sans-serif" font-size="10" fill="#6b7280">Bottoms</text>
+  <text x="352" y="100" font-family="sans-serif" font-size="10" fill="#ec4899">Sale</text>
+  <text x="430" y="100" font-family="sans-serif" font-size="13" fill="#ec4899" text-anchor="end">🛍 3</text>
+  <line x1="46" y1="110" x2="430" y2="110" stroke="#fce7f3" stroke-width="1"/>
+
+  <!-- Hero banner -->
+  <rect x="46" y="120" width="398" height="108" rx="8" fill="url(#hero)"/>
+  <text x="160" y="158" font-family="sans-serif" font-size="10" fill="#f9a8d4" letter-spacing="4">NEW COLLECTION</text>
+  <text x="160" y="188" font-family="sans-serif" font-size="24" fill="#fff" font-weight="800">Autumn</text>
+  <text x="160" y="214" font-family="sans-serif" font-size="24" fill="#f9a8d4" font-weight="800">Essentials</text>
+  <rect x="310" y="128" width="120" height="88" rx="8" fill="#500724" opacity="0.5"/>
+  <text x="370" y="182" font-family="sans-serif" font-size="36" text-anchor="middle">👗</text>
+
+  <!-- Product cards -->
+  <rect x="46"  y="242" width="122" height="148" rx="8" fill="#fff5f8"/>
+  <rect x="46"  y="242" width="122" height="92"  rx="8" fill="#fce7f3"/>
+  <text x="107" y="294" font-family="sans-serif" font-size="32" text-anchor="middle">🧥</text>
+  <text x="62"  y="350" font-family="sans-serif" font-size="10" fill="#1f2937" font-weight="600">Linen Coat</text>
+  <text x="62"  y="366" font-family="sans-serif" font-size="11" fill="#ec4899" font-weight="700">¥18,000</text>
+  <text x="62"  y="380" font-family="monospace"  font-size="9"  fill="#9ca3af" text-decoration="line-through">¥24,000</text>
+
+  <rect x="178" y="242" width="122" height="148" rx="8" fill="#fff5f8"/>
+  <rect x="178" y="242" width="122" height="92"  rx="8" fill="#fce7f3"/>
+  <text x="239" y="294" font-family="sans-serif" font-size="32" text-anchor="middle">👔</text>
+  <text x="194" y="350" font-family="sans-serif" font-size="10" fill="#1f2937" font-weight="600">Silk Blouse</text>
+  <text x="194" y="366" font-family="sans-serif" font-size="11" fill="#ec4899" font-weight="700">¥9,500</text>
+
+  <rect x="310" y="242" width="122" height="148" rx="8" fill="#fff5f8"/>
+  <rect x="310" y="242" width="122" height="92"  rx="8" fill="#fce7f3"/>
+  <text x="371" y="294" font-family="sans-serif" font-size="32" text-anchor="middle">👖</text>
+  <text x="326" y="350" font-family="sans-serif" font-size="10" fill="#1f2937" font-weight="600">Wide Trousers</text>
+  <text x="326" y="366" font-family="sans-serif" font-size="11" fill="#ec4899" font-weight="700">¥14,000</text>
+
+  <!-- Lighthouse scores -->
+  <rect x="46" y="400" width="398" height="16" rx="4" fill="#fff5f8"/>
+  <text x="66" y="412" font-family="monospace" font-size="9" fill="#9d174d" font-weight="600">Lighthouse: </text>
+  <text x="148" y="412" font-family="monospace" font-size="9" fill="#ec4899">Perf 98</text>
+  <text x="210" y="412" font-family="monospace" font-size="9" fill="#10b981">A11y 95</text>
+  <text x="268" y="412" font-family="monospace" font-size="9" fill="#3b82f6">SEO 100</text>
+  <text x="326" y="412" font-family="monospace" font-size="9" fill="#f59e0b">BP 100</text>
+
+  <!-- ══ RIGHT PANEL ══ -->
+  <text x="492" y="72"  font-family="sans-serif" font-size="11" fill="#ec4899" font-weight="700" letter-spacing="3">HEADLESS COMMERCE</text>
+  <text x="492" y="124" font-family="sans-serif" font-size="38" fill="#1f2937" font-weight="900" letter-spacing="-1">Rumusha</text>
+  <text x="492" y="158" font-family="sans-serif" font-size="15" fill="#ec4899">Japanese Fashion Store</text>
+  <rect x="492" y="168" width="260" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="492" y="198" font-family="sans-serif" font-size="12" fill="#6b7280">Shopify headless + Next.js 14.</text>
+  <text x="492" y="216" font-family="sans-serif" font-size="12" fill="#6b7280">Server-side GraphQL. Zero lag.</text>
+
+  <text x="492" y="252" font-family="sans-serif" font-size="12" fill="#374151">◆  Storefront GraphQL API</text>
+  <text x="492" y="272" font-family="sans-serif" font-size="12" fill="#374151">◆  ISR + server-side caching</text>
+  <text x="492" y="292" font-family="sans-serif" font-size="12" fill="#374151">◆  Framer Motion reveal anims</text>
+  <text x="492" y="312" font-family="sans-serif" font-size="12" fill="#374151">◆  ARIA accessibility optimised</text>
+  <text x="492" y="332" font-family="sans-serif" font-size="12" fill="#374151">◆  OpenGraph + Twitter SEO</text>
+  <text x="492" y="352" font-family="sans-serif" font-size="12" fill="#374151">◆  Responsive Swiper sliders</text>
+
+  <rect x="492" y="370" width="76" height="22" rx="11" fill="#ec4899"/>
+  <text x="530" y="385" font-family="monospace" font-size="10" fill="#fff" text-anchor="middle">Next.js 14</text>
+  <rect x="576" y="370" width="62" height="22" rx="11" fill="#1f2937"/>
+  <text x="607" y="385" font-family="monospace" font-size="10" fill="#fff" text-anchor="middle">Shopify</text>
+  <rect x="646" y="370" width="68" height="22" rx="11" fill="#1f2937"/>
+  <text x="680" y="385" font-family="monospace" font-size="10" fill="#fff" text-anchor="middle">GraphQL</text>
+  <rect x="492" y="398" width="76" height="22" rx="11" fill="#fff5f8" stroke="#fce7f3" stroke-width="1"/>
+  <text x="530" y="413" font-family="monospace" font-size="10" fill="#ec4899" text-anchor="middle">Tailwind</text>
+  <rect x="576" y="398" width="84" height="22" rx="11" fill="#fff5f8" stroke="#fce7f3" stroke-width="1"/>
+  <text x="618" y="413" font-family="monospace" font-size="10" fill="#6b7280" text-anchor="middle">Framer Motion</text>
+
+  <rect x="0" y="422" width="800" height="28" fill="#881337"/>
+  <rect x="0" y="422" width="800" height="2" fill="url(#accent)"/>
+  <text x="400" y="440" font-family="monospace" font-size="11" fill="#f9a8d4" text-anchor="middle">Shopify Headless · GraphQL API · ISR · Framer Motion · ARIA · SEO 100</text>
+</svg>

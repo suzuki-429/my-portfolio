@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#f5f5f0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#44403c"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#292524"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- ══ STORE MOCKUP (left) ══ -->
+  <rect x="30" y="28" width="430" height="394" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+  <!-- Browser chrome -->
+  <rect x="30" y="28" width="430" height="38" rx="14" fill="#f5f5f4"/>
+  <rect x="30" y="50" width="430" height="16" fill="#f5f5f4"/>
+  <circle cx="52" cy="47" r="5" fill="#fca5a5"/>
+  <circle cx="68" cy="47" r="5" fill="#fcd34d"/>
+  <circle cx="84" cy="47" r="5" fill="#86efac"/>
+  <rect x="148" y="39" width="194" height="16" rx="8" fill="#e7e5e4"/>
+  <text x="245" y="51" font-family="monospace" font-size="9" fill="#78716c" text-anchor="middle">store.danshari.dev</text>
+
+  <!-- Navbar -->
+  <rect x="46" y="78" width="400" height="32" fill="#fff"/>
+  <text x="66" y="100" font-family="sans-serif" font-size="16" fill="#1c1917" font-weight="800" letter-spacing="2">断捨離</text>
+  <text x="168" y="100" font-family="sans-serif" font-size="11" fill="#78716c">Shop</text>
+  <text x="214" y="100" font-family="sans-serif" font-size="11" fill="#78716c">Collections</text>
+  <text x="300" y="100" font-family="sans-serif" font-size="11" fill="#78716c">About</text>
+  <text x="434" y="100" font-family="sans-serif" font-size="13" fill="#1c1917" text-anchor="end">🛒 2</text>
+  <line x1="46" y1="110" x2="430" y2="110" stroke="#e7e5e4" stroke-width="1"/>
+
+  <!-- Hero section -->
+  <rect x="46" y="120" width="400" height="108" rx="8" fill="url(#hero)"/>
+  <text x="180" y="158" font-family="sans-serif" font-size="10" fill="#a8a29e" letter-spacing="5">MINIMALIST LIVING</text>
+  <text x="180" y="188" font-family="sans-serif" font-size="26" fill="#ffffff" font-weight="800">断捨離</text>
+  <text x="180" y="210" font-family="sans-serif" font-size="11" fill="#78716c">Declutter · Simplify · Live.</text>
+  <!-- small product peek -->
+  <rect x="340" y="128" width="90" height="90" rx="6" fill="#292524" opacity="0.6"/>
+  <text x="385" y="182" font-family="sans-serif" font-size="28" text-anchor="middle">🏺</text>
+
+  <!-- Product grid -->
+  <rect x="46"  y="242" width="122" height="148" rx="8" fill="#fafaf9"/>
+  <rect x="46"  y="242" width="122" height="90"  rx="8" fill="#f0ede8"/>
+  <text x="107" y="294" font-family="sans-serif" font-size="30" text-anchor="middle">🏺</text>
+  <text x="62"  y="348" font-family="sans-serif" font-size="10" fill="#1c1917" font-weight="600">Ceramic Vase</text>
+  <text x="62"  y="364" font-family="sans-serif" font-size="10" fill="#78716c">¥4,800</text>
+  <text x="62"  y="378" font-family="sans-serif" font-size="9"  fill="#a8a29e">In stock</text>
+
+  <rect x="178" y="242" width="122" height="148" rx="8" fill="#fafaf9"/>
+  <rect x="178" y="242" width="122" height="90"  rx="8" fill="#e8e4de"/>
+  <text x="239" y="294" font-family="sans-serif" font-size="30" text-anchor="middle">🪴</text>
+  <text x="194" y="348" font-family="sans-serif" font-size="10" fill="#1c1917" font-weight="600">Bonsai Stand</text>
+  <text x="194" y="364" font-family="sans-serif" font-size="10" fill="#78716c">¥12,000</text>
+  <text x="194" y="378" font-family="sans-serif" font-size="9"  fill="#a8a29e">In stock</text>
+
+  <rect x="310" y="242" width="122" height="148" rx="8" fill="#fafaf9"/>
+  <rect x="310" y="242" width="122" height="90"  rx="8" fill="#f0ede8"/>
+  <text x="371" y="294" font-family="sans-serif" font-size="30" text-anchor="middle">🕯️</text>
+  <text x="326" y="348" font-family="sans-serif" font-size="10" fill="#1c1917" font-weight="600">Soy Candle</text>
+  <text x="326" y="364" font-family="sans-serif" font-size="10" fill="#78716c">¥2,200</text>
+  <text x="326" y="378" font-family="sans-serif" font-size="9"  fill="#a8a29e">In stock</text>
+
+  <!-- Powered -->
+  <text x="250" y="410" font-family="monospace" font-size="9" fill="#a8a29e" text-anchor="middle">Powered by Shopify 2.0  ·  Tailwind CSS</text>
+
+  <!-- ══ RIGHT PANEL ══ -->
+  <text x="492" y="72"  font-family="sans-serif" font-size="11" fill="#78716c" font-weight="700" letter-spacing="3">SHOPIFY 2.0 THEME</text>
+  <text x="492" y="128" font-family="sans-serif" font-size="50" fill="#1c1917" font-weight="900" letter-spacing="-2">断捨離</text>
+  <text x="492" y="162" font-family="sans-serif" font-size="18" fill="#44403c" font-weight="500">Danshari</text>
+  <rect x="492" y="172" width="260" height="3" rx="2" fill="url(#accent)"/>
+
+  <text x="492" y="202" font-family="sans-serif" font-size="13" fill="#57534e">Minimalist Shopify 2.0 theme.</text>
+  <text x="492" y="220" font-family="sans-serif" font-size="13" fill="#57534e">Built for custom storefronts.</text>
+
+  <text x="492" y="256" font-family="sans-serif" font-size="12" fill="#292524">◆  Online Store 2.0 architecture</text>
+  <text x="492" y="276" font-family="sans-serif" font-size="12" fill="#292524">◆  Tailwind CSS utility-first</text>
+  <text x="492" y="296" font-family="sans-serif" font-size="12" fill="#292524">◆  Predictive Search API</text>
+  <text x="492" y="316" font-family="sans-serif" font-size="12" fill="#292524">◆  CSS design tokens</text>
+  <text x="492" y="336" font-family="sans-serif" font-size="12" fill="#292524">◆  Blank-slate customisable</text>
+
+  <rect x="492" y="358" width="68" height="22" rx="11" fill="#1c1917"/>
+  <text x="526" y="373" font-family="monospace" font-size="10" fill="#fafaf9" text-anchor="middle">Shopify</text>
+  <rect x="568" y="358" width="52" height="22" rx="11" fill="#1c1917"/>
+  <text x="594" y="373" font-family="monospace" font-size="10" fill="#fafaf9" text-anchor="middle">Liquid</text>
+  <rect x="628" y="358" width="76" height="22" rx="11" fill="#1c1917"/>
+  <text x="666" y="373" font-family="monospace" font-size="10" fill="#fafaf9" text-anchor="middle">Tailwind</text>
+  <rect x="492" y="386" width="68" height="22" rx="11" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="526" y="401" font-family="monospace" font-size="10" fill="#57534e" text-anchor="middle">OS 2.0</text>
+  <rect x="568" y="386" width="52" height="22" rx="11" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="594" y="401" font-family="monospace" font-size="10" fill="#57534e" text-anchor="middle">CSS</text>
+
+  <rect x="0" y="422" width="800" height="28" fill="#1c1917"/>
+  <rect x="0" y="422" width="800" height="2" fill="url(#accent)"/>
+  <text x="400" y="440" font-family="monospace" font-size="11" fill="#78716c" text-anchor="middle">Blank Slate · Tailwind CSS · Design Tokens · Predictive Search · OS 2.0</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08051a"/>
+      <stop offset="100%" stop-color="#110d2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="userbubble" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <filter id="blob"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="230" cy="200" rx="240" ry="160" fill="#8b5cf6" opacity="0.08" filter="url(#blob)"/>
+
+  <!-- ══ STREAMLIT APP MOCKUP ══ -->
+  <rect x="30" y="28" width="460" height="394" rx="14" fill="#0f0b22" stroke="#1e1640" stroke-width="1.5"/>
+
+  <!-- Sidebar -->
+  <rect x="30" y="28" width="116" height="394" rx="14" fill="#090620"/>
+  <rect x="130" y="28" width="16" height="394" fill="#090620"/>
+
+  <!-- sidebar content -->
+  <text x="88" y="60" font-family="sans-serif" font-size="11" fill="#8b5cf6" text-anchor="middle" font-weight="800" letter-spacing="1">SYNAPSE</text>
+  <line x1="46" y1="68" x2="130" y2="68" stroke="#1e1640" stroke-width="1"/>
+
+  <text x="88" y="88" font-family="sans-serif" font-size="9" fill="#6b7280" text-anchor="middle" letter-spacing="1">SELECT AGENT</text>
+
+  <!-- Agent 1 active -->
+  <rect x="46" y="96" width="84" height="30" rx="8" fill="#7c3aed" opacity="0.9"/>
+  <text x="88" y="116" font-family="sans-serif" font-size="10" fill="#fff" text-anchor="middle" font-weight="600">🔍 Search</text>
+
+  <!-- Agent 2 -->
+  <rect x="46" y="134" width="84" height="30" rx="8" fill="#1e1640"/>
+  <text x="88" y="154" font-family="sans-serif" font-size="10" fill="#a78bfa" text-anchor="middle">⚡ Productivity</text>
+
+  <!-- Agent 3 -->
+  <rect x="46" y="172" width="84" height="30" rx="8" fill="#1e1640"/>
+  <text x="88" y="192" font-family="sans-serif" font-size="10" fill="#a78bfa" text-anchor="middle">📊 Analytics</text>
+
+  <line x1="46" y1="214" x2="130" y2="214" stroke="#1e1640" stroke-width="1"/>
+  <text x="88" y="232" font-family="sans-serif" font-size="9" fill="#4b5563" text-anchor="middle" letter-spacing="1">HISTORY</text>
+  <text x="88" y="252" font-family="sans-serif" font-size="9" fill="#3b2f6e" text-anchor="middle">React trends 2026</text>
+  <text x="88" y="268" font-family="sans-serif" font-size="9" fill="#3b2f6e" text-anchor="middle">sales_q3.csv</text>
+  <text x="88" y="284" font-family="sans-serif" font-size="9" fill="#3b2f6e" text-anchor="middle">Draft reply email</text>
+  <text x="88" y="300" font-family="sans-serif" font-size="9" fill="#3b2f6e" text-anchor="middle">Python async tips</text>
+
+  <!-- Main chat area -->
+  <text x="300" y="54" font-family="sans-serif" font-size="13" fill="#a78bfa" text-anchor="middle" font-weight="700">Smart Search Agent</text>
+  <line x1="150" y1="64" x2="480" y2="64" stroke="#1e1640" stroke-width="1"/>
+
+  <!-- Chat messages -->
+  <!-- User msg 1 -->
+  <rect x="290" y="76" width="178" height="32" rx="16" fill="url(#userbubble)"/>
+  <text x="379" y="96" font-family="sans-serif" font-size="11" fill="#fff" text-anchor="middle">Latest trends in AI agents?</text>
+
+  <!-- AI response 1 -->
+  <rect x="158" y="118" width="264" height="66" rx="12" fill="#1e1640"/>
+  <text x="174" y="138" font-family="sans-serif" font-size="10" fill="#a78bfa" font-weight="600">🔍  Searching the web...</text>
+  <text x="174" y="156" font-family="sans-serif" font-size="10" fill="#9ca3af">Found 14 sources. Key findings:</text>
+  <text x="174" y="172" font-family="sans-serif" font-size="10" fill="#9ca3af">Multi-agent frameworks dominate 2026.</text>
+  <text x="174" y="184" font-family="monospace" font-size="9" fill="#4b5563">Updated 1s ago · 14 sources</text>
+
+  <!-- User msg 2 -->
+  <rect x="270" y="196" width="198" height="32" rx="16" fill="url(#userbubble)" opacity="0.8"/>
+  <text x="369" y="216" font-family="sans-serif" font-size="11" fill="#fff" text-anchor="middle">Summarise the top 3 papers</text>
+
+  <!-- AI typing -->
+  <rect x="158" y="238" width="140" height="32" rx="12" fill="#1e1640"/>
+  <text x="174" y="256" font-family="sans-serif" font-size="11" fill="#a78bfa">Synapse  </text>
+  <circle cx="263" cy="254" r="4" fill="#8b5cf6"/>
+  <circle cx="275" cy="254" r="4" fill="#8b5cf6" opacity="0.55"/>
+  <circle cx="287" cy="254" r="4" fill="#8b5cf6" opacity="0.25"/>
+
+  <!-- User msg 3 -->
+  <rect x="290" y="282" width="178" height="32" rx="16" fill="url(#userbubble)" opacity="0.6"/>
+  <text x="379" y="302" font-family="sans-serif" font-size="11" fill="#ede9fe" text-anchor="middle">Analyse sales_q3.csv</text>
+
+  <!-- AI analytics card -->
+  <rect x="158" y="324" width="264" height="52" rx="12" fill="#1e1640" stroke="#8b5cf620" stroke-width="1"/>
+  <text x="174" y="344" font-family="sans-serif" font-size="10" fill="#a78bfa" font-weight="600">📊  Switching to Data Analysis Agent</text>
+  <text x="174" y="360" font-family="sans-serif" font-size="10" fill="#9ca3af">Q3 Revenue ↑18%  ·  Churn ↓2.1%  ·  3 charts ready</text>
+  <text x="174" y="372" font-family="monospace" font-size="9" fill="#4b5563">Powered by OpenAI + LangChain</text>
+
+  <!-- Input bar -->
+  <rect x="158" y="386" width="300" height="28" rx="14" fill="#090620" stroke="#1e1640" stroke-width="1.5"/>
+  <text x="180" y="404" font-family="sans-serif" font-size="11" fill="#374151">Ask Anything...</text>
+  <rect x="440" y="390" width="24" height="20" rx="10" fill="#8b5cf6" opacity="0.9"/>
+  <text x="452" y="404" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#fff">↑</text>
+
+  <!-- ══ RIGHT PANEL ══ -->
+  <text x="514" y="72"  font-family="sans-serif" font-size="11" fill="#8b5cf6" font-weight="700" letter-spacing="3">MULTI-AGENT AI</text>
+  <text x="514" y="122" font-family="sans-serif" font-size="38" fill="#ffffff" font-weight="900" letter-spacing="-1">Synapse</text>
+  <text x="514" y="158" font-family="sans-serif" font-size="18" fill="#8b5cf6">Workflows</text>
+  <rect x="514" y="168" width="250" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="514" y="198" font-family="sans-serif" font-size="13" fill="#94a3b8">3 specialised agents.</text>
+  <text x="514" y="216" font-family="sans-serif" font-size="13" fill="#94a3b8">One natural language UI.</text>
+
+  <!-- Agent cards -->
+  <rect x="514" y="232" width="254" height="56" rx="8" fill="#1e1640" stroke="#8b5cf620" stroke-width="1"/>
+  <text x="530" y="252" font-family="sans-serif" font-size="11" fill="#a78bfa" font-weight="700">🔍  Smart Search Agent</text>
+  <text x="530" y="270" font-family="sans-serif" font-size="10" fill="#6b7280">Real-time web search &amp; summaries</text>
+  <text x="530" y="282" font-family="monospace"  font-size="9"  fill="#3b2f6e">LangChain · SerpAPI</text>
+
+  <rect x="514" y="296" width="254" height="56" rx="8" fill="#1e1640" stroke="#8b5cf620" stroke-width="1"/>
+  <text x="530" y="316" font-family="sans-serif" font-size="11" fill="#a78bfa" font-weight="700">⚡  Productivity Assistant</text>
+  <text x="530" y="334" font-family="sans-serif" font-size="10" fill="#6b7280">Email, calendar &amp; task automation</text>
+  <text x="530" y="346" font-family="monospace"  font-size="9"  fill="#3b2f6e">OpenAI · Gmail · Calendar</text>
+
+  <rect x="514" y="360" width="254" height="44" rx="8" fill="#1e1640" stroke="#8b5cf620" stroke-width="1"/>
+  <text x="530" y="380" font-family="sans-serif" font-size="11" fill="#a78bfa" font-weight="700">📊  Data Analysis Agent</text>
+  <text x="530" y="398" font-family="sans-serif" font-size="10" fill="#6b7280">Dataset insights &amp; visualisations</text>
+
+  <!-- badges -->
+  <rect x="514" y="412" width="58" height="20" rx="10" fill="#08051a" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="543" y="426" font-family="monospace" font-size="9" fill="#8b5cf6" text-anchor="middle">Python</text>
+  <rect x="580" y="412" width="68" height="20" rx="10" fill="#08051a" stroke="#64748b" stroke-width="1"/>
+  <text x="614" y="426" font-family="monospace" font-size="9" fill="#9ca3af" text-anchor="middle">Streamlit</text>
+  <rect x="656" y="412" width="76" height="20" rx="10" fill="#08051a" stroke="#64748b" stroke-width="1"/>
+  <text x="694" y="426" font-family="monospace" font-size="9" fill="#9ca3af" text-anchor="middle">LangChain</text>
+
+  <rect x="0" y="422" width="800" height="28" fill="#08051a"/>
+  <rect x="0" y="422" width="800" height="2" fill="url(#accent)"/>
+  <text x="400" y="440" font-family="monospace" font-size="11" fill="#2e1065" text-anchor="middle">Python · Streamlit · LangChain · OpenAI · Real-Time Search · Data Visualisation</text>
+</svg>

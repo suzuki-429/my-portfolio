@@ -30,11 +30,10 @@ const Projects = (props) => {
         <div className="section-content-container">
           <Fade triggerOnce>
             <div className="bento">
-              {data.projects?.slice(0, numberOfItems).map((project, index) => (
+              {data.projects?.slice(0, numberOfItems).map((project) => (
                 <ProjectCard
                   key={project.title}
                   project={project}
-                  featured={index === 0}
                 />
               ))}
             </div>

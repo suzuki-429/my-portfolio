@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160800"/>
+      <stop offset="100%" stop-color="#1e0e00"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <filter id="blob"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="240" cy="210" rx="240" ry="160" fill="#f97316" opacity="0.07" filter="url(#blob)"/>
+
+  <!-- ══ n8n CANVAS PANEL ══ -->
+  <rect x="30" y="28" width="460" height="394" rx="14" fill="#0e0600" stroke="#2a1200" stroke-width="1.5"/>
+
+  <!-- Dot grid bg -->
+  <g fill="#f97316" opacity="0.08">
+    <circle cx="70"  cy="58"  r="1.5"/><circle cx="110" cy="58"  r="1.5"/><circle cx="150" cy="58"  r="1.5"/><circle cx="190" cy="58"  r="1.5"/><circle cx="230" cy="58"  r="1.5"/><circle cx="270" cy="58"  r="1.5"/><circle cx="310" cy="58"  r="1.5"/><circle cx="350" cy="58"  r="1.5"/><circle cx="390" cy="58"  r="1.5"/><circle cx="430" cy="58"  r="1.5"/>
+    <circle cx="70"  cy="98"  r="1.5"/><circle cx="110" cy="98"  r="1.5"/><circle cx="150" cy="98"  r="1.5"/><circle cx="190" cy="98"  r="1.5"/><circle cx="230" cy="98"  r="1.5"/><circle cx="270" cy="98"  r="1.5"/><circle cx="310" cy="98"  r="1.5"/><circle cx="350" cy="98"  r="1.5"/><circle cx="390" cy="98"  r="1.5"/><circle cx="430" cy="98"  r="1.5"/>
+    <circle cx="70"  cy="138" r="1.5"/><circle cx="110" cy="138" r="1.5"/><circle cx="150" cy="138" r="1.5"/><circle cx="190" cy="138" r="1.5"/><circle cx="230" cy="138" r="1.5"/><circle cx="270" cy="138" r="1.5"/><circle cx="310" cy="138" r="1.5"/><circle cx="350" cy="138" r="1.5"/><circle cx="390" cy="138" r="1.5"/><circle cx="430" cy="138" r="1.5"/>
+  </g>
+
+  <!-- Canvas label -->
+  <text x="50" y="52" font-family="sans-serif" font-size="12" fill="#f97316" font-weight="700" letter-spacing="1">n8n</text>
+  <text x="80" y="52" font-family="sans-serif" font-size="11" fill="#6b7280"> / Marketing Team Voice Agent</text>
+
+  <!-- ── Workflow row 1 ── -->
+  <!-- Schedule Trigger -->
+  <rect x="48"  y="64" width="88" height="52" rx="8" fill="#1e0e00" stroke="#f97316" stroke-width="2"/>
+  <text x="92"  y="90"  font-family="sans-serif" font-size="20" text-anchor="middle">⏰</text>
+  <text x="92"  y="108" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Schedule</text>
+  <line x1="136" y1="90" x2="154" y2="90" stroke="#f97316" stroke-width="1.5"/>
+  <polygon points="154,86 162,90 154,94" fill="#f97316"/>
+
+  <!-- AI Agent -->
+  <rect x="162" y="64" width="88" height="52" rx="8" fill="#1e0e00" stroke="#fb923c" stroke-width="2"/>
+  <text x="206" y="90"  font-family="sans-serif" font-size="20" text-anchor="middle">🤖</text>
+  <text x="206" y="108" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">AI Agent</text>
+  <line x1="250" y1="90" x2="268" y2="90" stroke="#f97316" stroke-width="1.5"/>
+  <polygon points="268,86 276,90 268,94" fill="#f97316"/>
+
+  <!-- Newsletter -->
+  <rect x="276" y="64" width="100" height="52" rx="8" fill="#261000" stroke="#f97316" stroke-width="1"/>
+  <text x="326" y="90"  font-family="sans-serif" font-size="20" text-anchor="middle">📰</text>
+  <text x="326" y="108" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Newsletter Tool</text>
+
+  <!-- branch line down from agent -->
+  <line x1="206" y1="116" x2="206" y2="138" stroke="#f97316" stroke-width="1" stroke-dasharray="4,2"/>
+
+  <!-- ── Workflow row 2: tool nodes ── -->
+  <rect x="48"  y="138" width="88" height="52" rx="8" fill="#261000" stroke="#fb923c" stroke-width="1"/>
+  <text x="92"  y="164" font-family="sans-serif" font-size="20" text-anchor="middle">🖼️</text>
+  <text x="92"  y="182" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Image Gen</text>
+
+  <rect x="146" y="138" width="88" height="52" rx="8" fill="#261000" stroke="#fb923c" stroke-width="1"/>
+  <text x="190" y="164" font-family="sans-serif" font-size="20" text-anchor="middle">🎬</text>
+  <text x="190" y="182" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Avatar Video</text>
+
+  <rect x="244" y="138" width="88" height="52" rx="8" fill="#261000" stroke="#fb923c" stroke-width="1"/>
+  <text x="288" y="164" font-family="sans-serif" font-size="20" text-anchor="middle">🐦</text>
+  <text x="288" y="182" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Twitter Thread</text>
+
+  <rect x="342" y="138" width="88" height="52" rx="8" fill="#261000" stroke="#fb923c" stroke-width="1"/>
+  <text x="386" y="164" font-family="sans-serif" font-size="20" text-anchor="middle">📊</text>
+  <text x="386" y="182" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Report Email</text>
+
+  <!-- Divider -->
+  <line x1="44" y1="210" x2="480" y2="210" stroke="#2a1200" stroke-width="1.5"/>
+  <text x="50" y="226" font-family="sans-serif" font-size="9" fill="#f97316" font-weight="700" letter-spacing="2">OTHER SPECIALIST AGENTS</text>
+
+  <!-- ── Specialist agents row ── -->
+  <rect x="48"  y="234" width="96" height="62" rx="8" fill="#1a0600" stroke="#f97316" stroke-width="1"/>
+  <text x="96"  y="262" font-family="sans-serif" font-size="22" text-anchor="middle">🦷</text>
+  <text x="96"  y="282" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Dental Practice</text>
+  <text x="96"  y="293" font-family="monospace"  font-size="8"  fill="#9a3412" text-anchor="middle">Voice Agent</text>
+
+  <rect x="154" y="234" width="96" height="62" rx="8" fill="#1a0600" stroke="#f97316" stroke-width="1"/>
+  <text x="202" y="262" font-family="sans-serif" font-size="22" text-anchor="middle">💬</text>
+  <text x="202" y="282" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">WhatsApp Bot</text>
+  <text x="202" y="293" font-family="monospace"  font-size="8"  fill="#9a3412" text-anchor="middle">Hospitality</text>
+
+  <rect x="260" y="234" width="96" height="62" rx="8" fill="#1a0600" stroke="#f97316" stroke-width="1"/>
+  <text x="308" y="262" font-family="sans-serif" font-size="22" text-anchor="middle">📧</text>
+  <text x="308" y="282" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Gmail AI Triage</text>
+  <text x="308" y="293" font-family="monospace"  font-size="8"  fill="#9a3412" text-anchor="middle">Auto-Reply</text>
+
+  <rect x="366" y="234" width="96" height="62" rx="8" fill="#1a0600" stroke="#f97316" stroke-width="1"/>
+  <text x="414" y="262" font-family="sans-serif" font-size="22" text-anchor="middle">🔧</text>
+  <text x="414" y="282" font-family="sans-serif" font-size="9"  fill="#fed7aa" text-anchor="middle">Auto Repair</text>
+  <text x="414" y="293" font-family="monospace"  font-size="8"  fill="#9a3412" text-anchor="middle">Quote Agent</text>
+
+  <!-- Output node -->
+  <line x1="250" y1="296" x2="250" y2="316" stroke="#f97316" stroke-width="1" stroke-dasharray="4,2"/>
+  <rect x="116" y="316" width="268" height="52" rx="12" fill="#f97316" opacity="0.95"/>
+  <text x="250" y="342" font-family="sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Slack / Email / SMS Output</text>
+  <text x="250" y="360" font-family="monospace"  font-size="9"  fill="#fff8f0" text-anchor="middle">Automated delivery to stakeholders</text>
+
+  <!-- ══ RIGHT PANEL ══ -->
+  <text x="514" y="70"  font-family="sans-serif" font-size="12" fill="#f97316" font-weight="700" letter-spacing="3">AI AUTOMATION</text>
+  <text x="514" y="120" font-family="sans-serif" font-size="52" fill="#ffffff" font-weight="900" letter-spacing="-2">n8n</text>
+  <text x="514" y="154" font-family="sans-serif" font-size="16" fill="#fb923c">Workflow Agents</text>
+  <rect x="514" y="164" width="250" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="514" y="194" font-family="sans-serif" font-size="13" fill="#94a3b8">Production-ready automation</text>
+  <text x="514" y="212" font-family="sans-serif" font-size="13" fill="#94a3b8">templates for real businesses.</text>
+
+  <text x="514" y="248" font-family="sans-serif" font-size="12" fill="#fed7aa">🎙  Marketing Voice Agent</text>
+  <text x="514" y="268" font-family="sans-serif" font-size="12" fill="#fed7aa">📅  Dental Scheduling Bot</text>
+  <text x="514" y="288" font-family="sans-serif" font-size="12" fill="#fed7aa">💬  WhatsApp Hospitality AI</text>
+  <text x="514" y="308" font-family="sans-serif" font-size="12" fill="#fed7aa">📧  Gmail Auto-Triage Agent</text>
+  <text x="514" y="328" font-family="sans-serif" font-size="12" fill="#fed7aa">🌐  AI Web Developer Agent</text>
+
+  <rect x="514" y="352" width="40" height="22" rx="11" fill="#1e0e00" stroke="#f97316" stroke-width="1"/>
+  <text x="534" y="367" font-family="monospace" font-size="10" fill="#f97316" text-anchor="middle">n8n</text>
+  <rect x="562" y="352" width="64" height="22" rx="11" fill="#1e0e00" stroke="#64748b" stroke-width="1"/>
+  <text x="594" y="367" font-family="monospace" font-size="10" fill="#9ca3af" text-anchor="middle">OpenAI</text>
+  <rect x="634" y="352" width="82" height="22" rx="11" fill="#1e0e00" stroke="#64748b" stroke-width="1"/>
+  <text x="675" y="367" font-family="monospace" font-size="10" fill="#9ca3af" text-anchor="middle">ElevenLabs</text>
+  <rect x="514" y="380" width="60" height="22" rx="11" fill="#1e0e00" stroke="#64748b" stroke-width="1"/>
+  <text x="544" y="395" font-family="monospace" font-size="10" fill="#9ca3af" text-anchor="middle">HeyGen</text>
+  <rect x="582" y="380" width="76" height="22" rx="11" fill="#1e0e00" stroke="#64748b" stroke-width="1"/>
+  <text x="620" y="395" font-family="monospace" font-size="10" fill="#9ca3af" text-anchor="middle">Gmail API</text>
+  <rect x="666" y="380" width="82" height="22" rx="11" fill="#1e0e00" stroke="#64748b" stroke-width="1"/>
+  <text x="707" y="395" font-family="monospace" font-size="10" fill="#9ca3af" text-anchor="middle">LangChain</text>
+
+  <rect x="0" y="422" width="800" height="28" fill="#160800"/>
+  <rect x="0" y="422" width="800" height="2" fill="url(#accent)"/>
+  <text x="400" y="440" font-family="monospace" font-size="11" fill="#78350f" text-anchor="middle">6 AI Agents · Voice · WhatsApp · Gmail · Calendar · Newsletter · Web Scraping</text>
+</svg>

@@ -1,153 +1,247 @@
 {
-    "projects" : [
+    "projects": [
         {
-            "image" : "images/projects/portfolio-poster.png",
-            "title": "My Portfolio",
-            "bodyText": "- Developer Portfolio Website made in React\n -  Fully customisable and dynamic, easily change data and images.\n - Dark Mode Support",
+            "image": "images/projects/aura-ai-saas.svg",
+            "title": "AI-Powered SaaS Website Builder (Aura)",
+            "bodyText": "- AI agent-powered platform that generates full-stack web apps from a chat prompt — no code required.\n- Agents can refactor, extend, and evolve your app with persistent memory across sessions.\n- Built-in auth, subscription billing, free deployment window, and live code tree view.\n- Secure sandbox execution via **E2B** + **Docker** templates.",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/suzuki-429"
-                },
-                {
-                    "text": "Live",
-                    "href": "https://suzuki-yuuhei.netlify.app"
+                    "href": "https://github.com/suzuki-429/AI-Powered-SaaS-Website-Builder"
                 }
             ],
-            "tags" : [
+            "tags": [
+                "Next.js",
                 "React",
-                "Portfolio",
-                "JavaScript"
+                "Tailwind CSS",
+                "tRPC",
+                "Prisma",
+                "PostgreSQL",
+                "OpenAI",
+                "Docker"
             ]
         },
         {
-            "image" : "images/projects/caaring-poster.png",
-            "title": "MRR-Growth-Analytics-Dashboard",
-            "bodyText": "- A Cab Sharing web app made using **Django** for **VIT** Students. People can create a new cab or request to join an existing cab.\n - Added User authentication and password reset using **SendGrid**.\n - Deployed on **heroku** using **gunicorn**.",
+            "image": "images/projects/bi-dashboard.svg",
+            "title": "Real-Time BI Founder Analytics Dashboard",
+            "bodyText": "- Event-driven platform that ingests business events and delivers real-time MRR, churn, and usage signals.\n- Live dashboard and founder feed powered by **Socket.io** with deduplication and conflict handling.\n- Full **Stripe** subscription lifecycle + webhook handling.\n- JWT auth, Helmet security middleware, and Redis state/caching layer.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/Real-time-business-intelligence-founder-analytics-dashboard"
+                }
+            ],
+            "tags": [
+                "Next.js 14",
+                "Node.js",
+                "TypeScript",
+                "Prisma",
+                "PostgreSQL",
+                "Redis",
+                "Socket.io",
+                "Stripe"
+            ]
+        },
+        {
+            "image": "images/projects/mrr-dashboard.svg",
+            "title": "MRR Growth Analytics Dashboard",
+            "bodyText": "- Lightweight MRR & SaaS analytics dashboard for indie developers and solo founders.\n- Full-stack TypeScript monorepo: React 19 + Vite frontend and Express 5 REST API backend.\n- Tracks MRR, customer growth, churn, refunds, and auto-calculates KPIs (Net MRR, ARPU, churn rate).\n- Interactive charts via **Recharts** and real-time UI with **Framer Motion**.",
             "links": [
                 {
                     "text": "GitHub",
                     "href": "https://github.com/suzuki-429/MRR-Growth-Analytics-Dashboard"
-                },
-                {
-                    "text": "Live",
-                    "href": "mrr-growth-analytics.netlify.app"
                 }
             ],
-            "tags" : [
-                "React",
-                "Typescript",
-                "Node.js",
-                "Express.js",
-                "PostgreSQL"
-               
-            ]
-        },
-        {
-            "image" : "images/projects/quiet-hours-poster.jpg",
-            "title": "free-open-source-event-ticket-booking",
-            "bodyText": "- An Android App that **automatically silences** your phone during class hours, designed for **VITians**.\n - Option to select class **slots** and **custom time**.\n - Option to put on Vibrate instead of Silent.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/suzuki-429/free-open-source-event-ticket-booking"
-                },
-                 {
-                    "text": "Live",
-                    "href": "http://free-open-source-event-ticket-booking.netlify.app"
-                }
-            ],
-            "tags" : [
-                "React",
-                "Typescript",
-                "Node.js",
-                "Express.js",
-                "PostgreSQL"
-            ]
-        },
-        {
-            "title": "Secure Chat App",
-            "bodyText": "- An Android App that allows users to send texts in real time.\n - End to End encryption using **RSA** Algorithm.\n - Uses **Firebase** database to store texts.\n - Secured with **Fingerprint** lock.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/SecureChatApp"
-                }
-            ],
-            "tags" : [
-                "Java",
-                "Android",
-                "Firebase",
-                "RSA"
-            ]
-        },
-        {
-            "title": "MVVM Sample App",
-            "bodyText": "- An Android App that loads data from mock API and show in both **LinearLayout** and **GridLayout RecyclerView**.\n - Offline support using **Room** DB and **NetworkBoundResource**.\n - Uses the **MVVM** architecture.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/mvvm-sample-app"
-                }
-            ],
-            "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Room",
-                "Coroutines",
-                "Flow",
-                "Hilt-Dagger",
-                "NetworkBoundResource"
-            ]
-        },
-        {
-            "title": "Feed List App",
-            "bodyText": "- An Android App that loads list of feeds from a **paginated** API and shows in a RecyclerView.\n - Uses the **MVVM** architecture.\n - Uses **Paging 3** library along with other Architecture Components.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/Paginated-App-Feeds-List"
-                }
-            ],
-            "tags" : [
-                "Kotlin",
-                "Android",
-                "MVVM",
-                "Paging 3",
-                "Coroutines",
-                "Flow"
-            ]
-        },
-        {
-            "title": "Task Tracker",
-            "bodyText": "- A simple Task Tracker web app made with **Angular 12**.\n - Uses **mock JSON server** to get, add, delete or update tasks.",
-            "links": [
-                {
-                    "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/task-tracker-app"
-                }
-            ],
-            "tags" : [
+            "tags": [
+                "React 19",
                 "TypeScript",
-                "Angular 12",
-                "JavaScript"
+                "Node.js",
+                "Express.js",
+                "PostgreSQL",
+                "Drizzle ORM",
+                "Tailwind CSS"
             ]
         },
         {
-            "title": "Image Encryption/Decryption",
-            "bodyText": "- A Web App for Image Encryption and Decryption made in **Django**.\n - Uses **SDES** algorithm for encryption/decryption.",
+            "image": "images/projects/multi-ai-saas.svg",
+            "title": "Multi-Tool AI SaaS Platform (Gen.AI)",
+            "bodyText": "- Full-stack PERN application offering a suite of AI-powered tools: article generator, blog title generator, image generator, background remover, object remover, and resume analyzer.\n- Secure auth and subscription billing via **Clerk**; serverless PostgreSQL on **Neon**.\n- AI powered by **Gemini API** and **ClipDrop API**; media handled through **Cloudinary**.\n- Smooth animations with **Framer Motion** and fully responsive across all devices.",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/mayankagarwal09/img-encrypt-sdes"
+                    "href": "https://github.com/suzuki-429/multi-tool-AI-SaaS-platform"
                 }
             ],
-            "tags" : [
+            "tags": [
+                "React",
+                "Node.js",
+                "Express.js",
+                "PostgreSQL",
+                "Gemini API",
+                "Clerk",
+                "Cloudinary",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "image": "images/projects/event-booking.svg",
+            "title": "Free Open-Source Event Ticket Booking System",
+            "bodyText": "- Open-source seat booking system for small venues, theatre groups, and community events.\n- Interactive visual seat maps with real-time availability and multiple ticket types (adult/child/concession).\n- Admin dashboard for managing shows, performances, venues, and bookings.\n- Embeddable via **iframe**; roadmap includes QR tickets, email notifications, and full Stripe payments.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/Free-open-source-event-ticket-booking-system"
+                }
+            ],
+            "tags": [
+                "Next.js",
+                "TypeScript",
+                "Supabase",
+                "PostgreSQL",
+                "Tailwind CSS",
+                "Stripe"
+            ]
+        },
+        {
+            "image": "images/projects/staff-mgmt.svg",
+            "title": "Staff Management System",
+            "bodyText": "- Full-stack staff management application for handling employee records, roles, and schedules.\n- Includes CRUD operations, role-based access control, and an admin dashboard.\n- Built with a modern React frontend and a RESTful Node.js/Express backend.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/staff-Management-System"
+                }
+            ],
+            "tags": [
+                "React",
+                "Node.js",
+                "Express.js",
+                "PostgreSQL",
+                "TypeScript"
+            ]
+        },
+        {
+            "image": "images/projects/danshari.svg",
+            "title": "Danshari — Shopify 2.0 Headless Theme",
+            "bodyText": "- Minimalist blank-slate Shopify Online Store 2.0 theme built with **Tailwind CSS** and Liquid.\n- Design token system via CSS custom properties; global settings for colors, typography, and favicon.\n- Predictive Search API enabled by default; responsive breakpoints via VS Code snippets and Tailwind utilities.\n- Reusable Liquid snippets: auto-generating `srcset` for optimized images and a quantity selector component.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/danshari"
+                }
+            ],
+            "tags": [
+                "Shopify",
+                "Liquid",
+                "Tailwind CSS",
+                "CSS",
+                "E-Commerce"
+            ]
+        },
+        {
+            "image": "images/projects/headless-ecommerce.svg",
+            "title": "Headless E-Commerce Storefront (Rumusha)",
+            "bodyText": "- High-performance headless storefront for a Japanese clothing store built with **Next.js 14** and TypeScript.\n- Shopify headless backend integrated via the **Storefront GraphQL API**; queries run server-side and cached for speed.\n- Responsive design prototyped in Figma; custom reveal animations with **Framer Motion** and customised Swiper sliders.\n- Accessibility-focused (ARIA, heading structure) and fully SEO-optimised (OpenGraph, Twitter Card, metadata).",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/headless-e-commerce-storefront"
+                },
+                {
+                    "text": "Live",
+                    "href": "https://clothing-store.rashidshamloo.com/"
+                }
+            ],
+            "tags": [
+                "Next.js 14",
+                "TypeScript",
+                "React",
+                "Shopify",
+                "GraphQL",
+                "Tailwind CSS",
+                "Framer Motion"
+            ]
+        },
+        {
+            "image": "images/projects/email-automation.svg",
+            "title": "Customer Support Email Automation",
+            "bodyText": "- AI-powered email automation system using **LangGraph** multi-agent workflows and **RAG** for accurate responses.\n- Continuously monitors Gmail, categorises emails (complaint / inquiry / feedback / unrelated), and auto-drafts replies.\n- RAG layer retrieves business/product knowledge for product inquiries; a QA agent validates every draft before sending.\n- Deployable as a REST API via **LangServe + FastAPI**; backed by Groq LLaMA-3.1 and Google Gemini embeddings.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/Email-Automation"
+                }
+            ],
+            "tags": [
                 "Python",
-                "Django",
-                "SDES",
-                "Cryptography"
+                "LangChain",
+                "LangGraph",
+                "FastAPI",
+                "RAG",
+                "Groq",
+                "Gemini API",
+                "Gmail API"
+            ]
+        },
+        {
+            "image": "images/projects/n8n-automation.svg",
+            "title": "n8n AI Automation Workflows",
+            "bodyText": "- Collection of production-ready **n8n** agents and workflow templates for marketing, support, and business automation.\n- Marketing Team Voice Agent orchestrates newsletter writing, AI image generation, talking avatar videos, and social repurposing via ElevenLabs and HeyGen.\n- Specialised agents for dental practice scheduling (Google Calendar), WhatsApp hospitality chatbot, and AI Gmail triage.\n- AI Web Developer agent can scrape, analyse, and rebuild web pages autonomously.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/n8n-AI-Automation"
+                }
+            ],
+            "tags": [
+                "n8n",
+                "AI Agents",
+                "Automation",
+                "OpenAI",
+                "ElevenLabs",
+                "LangChain",
+                "Gmail API"
+            ]
+        },
+        {
+            "image": "images/projects/ai-chatbot.svg",
+            "title": "AI Agent Chatbot Platform (Synapse Workflows)",
+            "bodyText": "- Multi-agent AI chatbot platform with a **Streamlit** UI and natural language interface.\n- Three specialised agents: Smart Search Agent (real-time web search & summaries), Productivity Assistant (email, calendar, to-do automation), and Data Analysis Agent (dataset insights & visualisations).\n- Clean chat interface built with Streamlit, HTML, CSS, and JavaScript; includes a one-click Deploy option.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/AI-Agent-Chatbot-platform"
+                }
+            ],
+            "tags": [
+                "Python",
+                "Streamlit",
+                "AI Agents",
+                "LangChain",
+                "OpenAI",
+                "Data Analysis"
+            ]
+        },
+        {
+            "image": "images/projects/k8s-todo.svg",
+            "title": "Kubernetes Todo App",
+            "bodyText": "- Production-ready full-stack todo app demonstrating cloud-native deployment end-to-end.\n- **React + TypeScript + Vite** frontend; **Python FastAPI + SQLAlchemy** backend; PostgreSQL in production, SQLite in dev.\n- JWT-based authentication; full CRUD API with Swagger docs auto-generated by FastAPI.\n- Infrastructure-as-code with **Terraform** for AWS ECS deployment; local dev via **Docker Compose**.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github.com/suzuki-429/Kubernetes-todo-app"
+                }
+            ],
+            "tags": [
+                "React",
+                "TypeScript",
+                "FastAPI",
+                "Python",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes",
+                "Terraform",
+                "AWS"
             ]
         }
     ]

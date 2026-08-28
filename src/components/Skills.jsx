@@ -35,7 +35,7 @@ function Skills(props) {
               {data.skills?.map((category) => (
                 <div
                   key={category.title}
-                  className="tile tile--interactive skill-category-tile span-2"
+                  className="tile tile--interactive skill-category-tile span-3"
                 >
                   <h3 className="skill-category-title">{category.title}</h3>
                   <div className="skill-grid">

@@ -2,15 +2,11 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import ReactMarkdown from 'react-markdown';
 
-const ProjectCard = ({ project, featured = false }) => {
+const ProjectCard = ({ project }) => {
   const parseBodyText = (text) => <ReactMarkdown>{text}</ReactMarkdown>;
 
   return (
-    <article
-      className={`tile tile--interactive project-card ${
-        featured ? 'span-4 project-card--featured' : 'span-2'
-      }`}
-    >
+    <article className="tile tile--interactive project-card span-2">
       {project?.image && (
         <div className="project-card__media">
           <img src={project.image} alt={project.title} />
@@ -53,7 +49,6 @@ const ProjectCard = ({ project, featured = false }) => {
 };
 
 ProjectCard.propTypes = {
-  featured: PropTypes.bool,
   project: PropTypes.shape({
     title: PropTypes.string.isRequired,
     bodyText: PropTypes.string.isRequired,
