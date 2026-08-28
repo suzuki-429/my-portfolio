@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#1a0a00"/>
+  <!-- Postman P logo -->
+  <circle cx="64" cy="64" r="46" fill="#ff6c37"/>
+  <!-- stylised P shape -->
+  <circle cx="60" cy="52" r="14" fill="#fff" opacity="0.95"/>
+  <circle cx="60" cy="52" r="8" fill="#ff6c37"/>
+  <rect x="44" y="46" width="8" height="36" rx="4" fill="#fff"/>
+  <!-- diagonal line accent -->
+  <line x1="64" y1="64" x2="86" y2="86" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="86" cy="86" r="5" fill="#fff"/>
+</svg>

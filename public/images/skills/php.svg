@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#1a1a2e"/>
+  <!-- PHP pill background -->
+  <ellipse cx="64" cy="64" rx="52" ry="28" fill="#777bb3"/>
+  <!-- PHP text -->
+  <text x="64" y="71" font-family="Arial Black, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="900" letter-spacing="2">PHP</text>
+  <!-- subtle shine -->
+  <ellipse cx="64" cy="50" rx="36" ry="10" fill="#ffffff" opacity="0.08"/>
+</svg>

@@ -9,30 +9,30 @@
                     "title": "React"
                 },
                 {
-                    "icon": "images/skills/nextjs.png",
+                    "icon": "images/skills/nextjs.svg",
                     "title": "Next.js"
                 },
                 {
                     "icon": "images/skills/typescript.png",
                     "title": "TypeScript"
                 }
+ 
             ]
         },
         {
             "title": "Backend",
             "items": [
-                 {
-                    "icon": "images/skills/php.png",
-                    "title": "PHP"
-                },
                 {
                     "icon": "images/skills/nodejs.png",
                     "title": "Node.js"
                 },
-        
                 {
                     "icon": "images/skills/python.png",
                     "title": "Python"
+                },
+                {
+                    "icon": "images/skills/php.svg",
+                    "title": "PHP"
                 }
             ]
         },
@@ -40,7 +40,7 @@
             "title": "Database",
             "items": [
                 {
-                    "icon": "images/skills/postgresql.png",
+                    "icon": "images/skills/postgresql.svg",
                     "title": "PostgreSQL"
                 },
                 {
@@ -52,7 +52,7 @@
                     "title": "MongoDB"
                 },
                 {
-                    "icon": "images/skills/redis.png",
+                    "icon": "images/skills/redis.svg",
                     "title": "Redis"
                 }
             ]
@@ -61,7 +61,7 @@
             "title": "Cloud & DevOps",
             "items": [
                 {
-                    "icon": "images/skills/aws.png",
+                    "icon": "images/skills/aws.svg",
                     "title": "AWS"
                 },
                 {
@@ -69,20 +69,12 @@
                     "title": "Docker"
                 },
                 {
-                    "icon": "images/skills/kubernetes.png",
+                    "icon": "images/skills/kubernetes.svg",
                     "title": "Kubernetes"
                 },
                 {
-                    "icon": "images/skills/terraform.png",
+                    "icon": "images/skills/terraform.svg",
                     "title": "Terraform"
-                },
-                {
-                    "icon": "images/skills/github-actions.png",
-                    "title": "GitHub Actions"
-                },
-                {
-                    "icon": "images/skills/git.png",
-                    "title": "CI/CD"
                 }
             ]
         },
@@ -94,16 +86,15 @@
                     "title": "Git"
                 },
                 {
-                    "icon": "images/skills/github.png",
+                    "icon": "images/skills/github.svg",
                     "title": "GitHub"
                 },
-            
                 {
-                    "icon": "images/skills/postman.png",
+                    "icon": "images/skills/postman.svg",
                     "title": "Postman"
                 },
                 {
-                    "icon": "images/skills/figma.png",
+                    "icon": "images/skills/figma.svg",
                     "title": "Figma"
                 }
             ]

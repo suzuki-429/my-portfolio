@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#0f172a"/>
+  <!-- Terraform diamond logo shapes -->
+  <!-- top-left purple diamond -->
+  <polygon points="24,20 54,36 54,70 24,54" fill="#7b42bc"/>
+  <!-- top-right purple diamond -->
+  <polygon points="74,10 104,26 104,60 74,44" fill="#7b42bc" opacity="0.75"/>
+  <!-- bottom center diamond -->
+  <polygon points="24,76 54,92 54,118 24,102" fill="#7b42bc" opacity="0.55"/>
+  <!-- accent lines -->
+  <line x1="54" y1="36" x2="74" y2="44" stroke="#a855f7" stroke-width="2" stroke-dasharray="4,3"/>
+</svg>

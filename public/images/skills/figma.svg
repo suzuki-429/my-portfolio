@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#1e1e2e"/>
+  <!-- Figma logo: 5 shapes -->
+  <!-- top-left: red -->
+  <path d="M44 20 Q44 36 52 36 L64 36 L64 20 Z" fill="#f24e1e"/>
+  <!-- bottom-left: green -->
+  <path d="M44 84 Q44 100 60 100 Q76 100 76 84 Q76 68 64 68 L44 68 Z" fill="#0acf83"/>
+  <!-- top-right: violet -->
+  <path d="M64 20 L64 36 L76 36 Q92 36 92 28 Q92 20 76 20 Z" fill="#a259ff"/>
+  <!-- middle: blue circle -->
+  <circle cx="76" cy="52" r="16" fill="#1abcfe"/>
+  <!-- middle-left: orange -->
+  <path d="M44 36 L44 68 L64 68 L64 36 Z" fill="#ff7262"/>
+</svg>
